@@ -28,7 +28,7 @@
 3. **Identification et estimation SARIMA :**
    - Inspection des fonctions d'autocorrélation (ACF/PACF) et de la matrice EACF sur la série stationnaire $\Delta_{12} X_t$.
    - Évaluation comparative de 5 architectures SARIMA avec procédure de sélection descendante (*backward*) pour écarter les coefficients non significatifs.
-4. **Diagnostic rigoureux des résidus :**
+4. **Diagnostic des résidus - Bruit Blanc :**
    - **Normalité :** Test de Jarque-Bera ($p$-value = 0,9949).
    - **Absence d'autocorrélation :** Test de Ljung-Box sur 24 retards ($p$-value = 0,2469).
    - **Espérance nulle :** Test $t$ de Student ($p$-value = 0,6175).
@@ -59,8 +59,8 @@
 - Les projections à 12 mois restituent fidèlement la dynamique saisonnière (pics hivernaux et creux estivaux) avec des intervalles de confiance à 95% scientifiquement étalonnés.
 
 ### Limites et perspectives
-- **Limites :** Le modèle repose sur une approche purement stochastique univariée, sans intégrer de variables explicatives exogènes dynamiques (températures quotidiennes, indicateurs d'activité industrielle).
-- **Perspectives :** Intégration d'un modèle ARIMAX ou SARIMAX incorporant des données météorologiques et d'un modèle de lissage exponentiel (TBATS/Prophet) à des fins de comparaison.
+- **Limites :** Le modèle repose sur une approche purement stochastique univariée, sans intégrer de variables explicatives exogènes (températures quotidiennes, indicateurs d'activité industrielle).
+- **Perspectives :** Intégration d'un modèle de type ARCH/GARCH pour estimer la variance conditionnelle si on observe une hétéroscédasticité conditionnelle. 
 
 ---
 
