@@ -9,6 +9,7 @@
 
 ## 2. SOURCES ET DONNÉES
 - **Origine des données :** Registre historique de la demande énergétique mensuelle suisse (fichier `monthly_full_release_long_format(1).csv.zip` dans le répertoire `data/`).
+  Données issues du site Ember : https://ember-energy.org/data/monthly-electricity-data/
 - **Périmètre et caractéristiques :**
   - **Période d'étude :** Janvier 2017 à 2025 (données mensuelles).
   - **Moyenne mensuelle :** 5,68 TWh.
